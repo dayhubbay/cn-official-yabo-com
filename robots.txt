@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://dayhubbay.github.io/cn-official-yabo-com/sitemap.xml
